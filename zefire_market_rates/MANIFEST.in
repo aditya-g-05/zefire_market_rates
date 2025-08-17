@@ -1,0 +1,13 @@
+include MANIFEST.in
+include requirements.txt
+include setup.py
+include README.md
+
+recursive-include zefire_market_rates *.json
+recursive-include zefire_market_rates *.py
+recursive-include zefire_market_rates *.js
+recursive-include zefire_market_rates *.css
+recursive-include zefire_market_rates *.html
+recursive-include zefire_market_rates *.md
+recursive-exclude * __pycache__
+recursive-exclude * *.pyc

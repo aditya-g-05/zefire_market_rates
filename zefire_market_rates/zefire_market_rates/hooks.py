@@ -1,0 +1,6 @@
+app_name = 'zefire_market_rates'
+app_title = 'Zefire Market Rates'
+app_publisher = 'Zefire Jewellery'
+app_description = 'Custom app for gold and diamond pricing'
+app_email = 'youremail@example.com'
+app_license = 'MIT'
